@@ -52,5 +52,9 @@ Inside each house, `shared/route.js` is the camera route, `shared/survey.js` is 
 ## Good to know
 
 - Minamo House is an invented house. You'll see older names in the comments, like Lintel and Casa Serra. It's the same house.
-- Three.js r160 is included and is under the MIT licence. The fonts on the page are under the SIL Open Font License.
+- Three.js r160 is included and has its own MIT licence. The fonts on the page are under the SIL Open Font License.
 - The skills come from [Meng To's free skills library](https://github.com/MengTo/Skills).
+
+## Licence
+
+The code of both houses is under the [MIT licence](LICENSE). You can use it, change it and build on it, paid work included. Just keep the licence file with it.
