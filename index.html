@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minamo House: a 3D house, all in code</title>
+<meta name="description" content="A flat floor plan that turns into a Japanese house you can walk through. Full code of both versions, the starter prompt and the detail sheet.">
+<meta name="theme-color" content="#F4EDE0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23B3261E'/%3E%3Cpath d='M12 30 32 14l20 16M18 28v22h28V28M32 50V34M18 39h28' fill='none' stroke='%23F6F1E6' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/shippori-mincho-b1-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="canonical" href="https://sam1983aing.github.io/minamo-house/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sam1983aing.github.io/minamo-house/">
+<meta property="og:title" content="Minamo House: a 3D house, all in code">
+<meta property="og:description" content="A flat floor plan that turns into a Japanese house you can walk through. Full code of both versions, the starter prompt and the detail sheet.">
+<meta property="og:image" content="https://sam1983aing.github.io/minamo-house/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The sunken living room of the house, with the kitchen behind it still half drawn in lines">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.className='js'</script>
+<script src="site.js" defer></script>
+</head>
+<body class="hub">
+<a class="skip" href="#houses">Skip to the houses</a>
+<header class="hero" id="top">
+<div class="stage">
+<div class="film"><canvas aria-hidden="true"></canvas><noscript><img src="img/door-o-1600.webp" alt=""></noscript></div>
+<div class="door left"><b class="lat t"></b><b class="lat b"></b><div class="title">
+<p class="eye">Floor plan to 3D</p><span class="seal" aria-hidden="true">家</span>
+<h1><span class="ln"><span>A 3D house,</span></span><span class="ln"><span>all in code</span></span></h1>
+<p class="sub">A flat floor plan that turns into a Japanese house you can walk through. Both versions are here with the full code, the prompt and my notes. Take them.</p>
+<p class="go"><a class="btn red" href="#houses">Walk the house <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn" href="detail-sheet.html">Detail sheet <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></p>
+</div></div>
+<div class="door right" aria-hidden="true"><b class="lat full"></b></div>
+<p class="hint" aria-hidden="true">Scroll and the walls go up</p>
+<div class="enter"><p>That was only the opening. The full walk goes in through this door.</p><p class="go"><a class="btn red" href="astra-6-3/index.html">Astra 6.3 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn red" href="opus-5-6/index.html">Opus 5.6 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></p></div>
+</div>
+</header>
+<main>
+<section id="houses" class="cut">
+<div class="wrap top"><h2>One house, two models</h2>
+<div class="two"><p>Astra 6.3 built this house in Codex and polished it first. Then Opus 5.6 got that polished copy and worked on the details for about fourteen hours. Later I moved eight newer Astra changes over so both still match.</p>
+<p>So it is not a race from zero and there is no winner here. Drag the bar, look at the plants, the stone and the light, and decide which one you like.</p></div></div>
+<div class="cmp" style="--x:50%">
+<div class="im a"><img class="" src="img/koi-a-1600.webp" srcset="img/koi-a-900.webp 900w, img/koi-a-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="Koi pond in the Astra 6.3 version" loading="lazy" decoding="async"></div><div class="im o"><img class="" src="img/koi-o-1600.webp" srcset="img/koi-o-900.webp 900w, img/koi-o-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="Koi pond in the Opus 5.6 version" loading="lazy" decoding="async"></div>
+<span class="tag l">Astra 6.3</span><span class="tag r">Opus 5.6</span>
+<span class="rail" aria-hidden="true"><i><svg viewBox="0 0 80 80"><path d="M30 22 12 40l18 18M50 22l18 18-18 18"/></svg></i></span>
+<input type="range" min="0" max="100" value="50" step="0.5" aria-label="Slide between the Astra 6.3 and the Opus 5.6 version">
+</div>
+<div class="rooms" role="group" aria-label="Pick a room"><button type="button" data-room="koi" aria-pressed="true">Koi pond</button><button type="button" data-room="door" aria-pressed="false">Front door</button><button type="button" data-room="living" aria-pressed="false">Living room</button><button type="button" data-room="kitchen" aria-pressed="false">Kitchen</button><button type="button" data-room="guest" aria-pressed="false">Guest room</button><button type="button" data-room="dining" aria-pressed="false">Dining room</button><button type="button" data-room="wardrobe" aria-pressed="false">Wardrobe</button><button type="button" data-room="garden" aria-pressed="false">Private garden</button></div>
+<div class="wrap pair">
+<article class="house">
+<div class="shoji"><img class="" src="img/entry-a-1600.webp" srcset="img/entry-a-900.webp 900w, img/entry-a-1600.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" width="1600" height="900" alt="Astra 6.3 version of the house" loading="lazy" decoding="async"><b class="pane l"></b><b class="pane r"></b></div>
+<div class="in">
+<h3>Astra 6.3</h3>
+<p>The one that built it. Plan, rooms, gardens and more than eighty hours of passes.</p>
+<ul class="facts"><li><b>92</b> files</li><li><b>2.9 MB</b> of code</li><li><b>0</b> images</li><li><b>0</b> 3D model files</li></ul>
+<p class="go"><a class="btn red" href="astra-6-3/index.html">Walk the house <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn" href="downloads/minamo-house-astra-6-3.zip" download>Get the code, 1.0 MB <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg></a></p>
+</div></article>
+<article class="house">
+<div class="shoji"><img class="" src="img/entry-o-1600.webp" srcset="img/entry-o-900.webp 900w, img/entry-o-1600.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" width="1600" height="900" alt="Opus 5.6 version of the house" loading="lazy" decoding="async"><b class="pane l"></b><b class="pane r"></b></div>
+<div class="in">
+<h3>Opus 5.6</h3>
+<p>Started from that polished copy, then went after the plants, the rocks, the wood and the light.</p>
+<ul class="facts"><li><b>102</b> files</li><li><b>3.2 MB</b> of code</li><li><b>0</b> images</li><li><b>0</b> 3D model files</li></ul>
+<p class="go"><a class="btn red" href="opus-5-6/index.html">Walk the house <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn" href="downloads/minamo-house-opus-5-6.zip" download>Get the code, 1.1 MB <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg></a></p>
+</div></article>
+</div>
+<div class="wrap"><div class="note"><h3>The first visit takes a while</h3><p>There is nothing to download but code, so your computer has to build the whole house before you can walk in. The very first time took 34 seconds for Astra and 56 for Opus on my Mac. After that it is much quicker. The floor plan shows up right away, so start scrolling slowly.</p><p>Use a laptop or a desktop if you can. I have not tested it on a real phone yet.</p></div></div>
+</section>
+
+<section id="prompt" class="cut dark">
+<div class="wrap split">
+<div><h2>The starter prompt</h2>
+<p>This is what I would type first. Swap the parts in brackets for your own idea. It will not give you my house, it gets you a first version of yours, and the real work starts there.</p>
+<p>The last paragraph matters as much as the idea. It makes the AI show you a few layouts and wait for your pick.</p>
+<div class="tabs" role="group" aria-label="Pick a version of the prompt"><button type="button" data-tab="now" aria-pressed="true">For this video</button><button type="button" data-tab="oct" aria-pressed="false">October original</button></div>
+<p class="which" data-for="now">Adapted for this video. One line is different: everything gets made in code now, so no textures to download. It is marked in the box.</p>
+<p class="which" data-for="oct" hidden>The one I shared in October, word for word. I tested it on 12 October with Opus 5.5 in an empty folder. It came back with three layouts in five minutes, and about fifty minutes later there was <a href="https://sam1983aing.github.io/casa-larga/">a walk to the first room</a>.</p>
+</div>
+<div class="sheet"><div class="sheetbar"><span>The prompt</span><button class="copy" type="button" data-copy="p-now"><span>Copy the prompt</span></button></div>
+<pre id="p-now" data-for="now" tabindex="0">I want to build a scroll-driven landing page for [an architecture studio, a house, a hotel, your subject].
+
+The idea: the page opens on a flat floor plan, like a sheet an architect prints. Black ink on paper, room names, dimensions. Nothing looks 3D. When the visitor scrolls, the walls rise out of the drawing, the camera comes down to the front door and walks through [the rooms you want, in order] at eye height. Each room stays a line drawing until the camera gets there, then the real materials sweep across it.
+
+What I care about:
+- The floor plan is not a picture. It is the real 3D model, cut at about 1.2 m and seen from straight above through a very long lens. The drawing and the building are the same thing.
+- The camera travels deep into the space, room after room. It does not orbit the building from outside.
+- It should feel like [a house that costs millions, your level of ambition]: big rooms, real furniture, late afternoon light.
+<mark>- three.js, GSAP ScrollTrigger and Lenis, plain files, no build step. Make everything in code: walls, furniture, plants, wood, stone, cloth and water. No image textures and no downloaded 3D models.</mark>
+
+Before you write any code, propose the layout of the building with sizes I can picture, and the camera path stop by stop. Give me two or three directions to choose from and wait for my answer. Then build in checkpoints. First checkpoint only: the plan sheet, the walls rising, and the walk to the first room. Record it and show me before you go further.</pre><pre id="p-oct" data-for="oct" tabindex="0" hidden>I want to build a scroll-driven landing page for [an architecture studio, a house, a hotel, your subject].
+
+The idea: the page opens on a flat floor plan, like a sheet an architect prints. Black ink on paper, room names, dimensions. Nothing looks 3D. When the visitor scrolls, the walls rise out of the drawing, the camera comes down to the front door and walks through [the rooms you want, in order] at eye height. Each room stays a line drawing until the camera gets there, then the real materials sweep across it.
+
+What I care about:
+- The floor plan is not a picture. It is the real 3D model, cut at about 1.2 m and seen from straight above through a very long lens. The drawing and the building are the same thing.
+- The camera travels deep into the space, room after room. It does not orbit the building from outside.
+- It should feel like [a house that costs millions, your level of ambition]: big rooms, real furniture, late afternoon light.
+- three.js, GSAP ScrollTrigger and Lenis, plain files, no build step. Free CC0 materials for the textures.
+
+Before you write any code, propose the layout of the building with sizes I can picture, and the camera path stop by stop. Give me two or three directions to choose from and wait for my answer. Then build in checkpoints. First checkpoint only: the plan sheet, the walls rising, and the walk to the first room. Record it and show me before you go further.</pre></div>
+</div>
+</section>
+
+<section id="steps" class="cut">
+<div class="wrap top"><h2>How it was built</h2><p class="lead">Six steps, in the same order as the video. The detail sheet has every technique with a line you can copy and the file it lives in.</p></div>
+<ol class="wrap steps"><li><a href="detail-sheet.html#plan"><div class="shoji"><img class="" src="img/step-plan-1600.webp" srcset="img/step-plan-900.webp 900w, img/step-plan-1600.webp 1600w" sizes="(max-width:700px) 100vw, (max-width:1100px) 50vw, 33vw" width="1600" height="900" alt="The flat ink floor plan of Minamo House, seen from straight above" loading="lazy" decoding="async"><b class="pane l"></b><b class="pane r"></b></div><span class="seal" aria-hidden="true">一</span><span class="tx"><small>Step 1</small><strong>Start with the floor plan</strong><span><em>The plan is the model</em><em>Raise the cut</em><em>One set of measurements</em></span></span></a></li><li><a href="detail-sheet.html#camera"><div class="shoji"><img class="" src="img/step-camera-1600.webp" srcset="img/step-camera-900.webp 900w, img/step-camera-1600.webp 1600w" sizes="(max-width:700px) 100vw, (max-width:1100px) 50vw, 33vw" width="1600" height="900" alt="The living room half way between ink drawing and real materials" loading="lazy" decoding="async"><b class="pane l"></b><b class="pane r"></b></div><span class="seal" aria-hidden="true">二</span><span class="tx"><small>Step 2</small><strong>Set the camera before the furniture</strong><span><em>One route with stops</em><em>The survey wave</em><em>Three versions before you choose</em></span></span></a></li><li><a href="detail-sheet.html#rooms"><div class="shoji"><img class="" src="img/step-rooms-1600.webp" srcset="img/step-rooms-900.webp 900w, img/step-rooms-1600.webp 1600w" sizes="(max-width:700px) 100vw, (max-width:1100px) 50vw, 33vw" width="1600" height="900" alt="Guest room 1 built in code, with the bed, the reed painting and the moon" loading="lazy" decoding="async"><b class="pane l"></b><b class="pane r"></b></div><span class="seal" aria-hidden="true">三</span><span class="tx"><small>Step 3</small><strong>Furnish one room at a time, from a picture</strong><span><em>A concept picture from the exact room camera</em><em>A finished room as the second picture</em><em>Rebuild it in code to match</em></span></span></a></li><li><a href="detail-sheet.html#polish"><div class="shoji"><img class="" src="img/step-polish-1600.webp" srcset="img/step-polish-900.webp 900w, img/step-polish-1600.webp 1600w" sizes="(max-width:700px) 100vw, (max-width:1100px) 50vw, 33vw" width="1600" height="900" alt="The patio with its koi pond, stones and red maple" loading="lazy" decoding="async"><b class="pane l"></b><b class="pane r"></b></div><span class="seal" aria-hidden="true">四</span><span class="tx"><small>Step 4</small><strong>Polish with skills and give it time</strong><span><em>Let the AI pick the skills</em><em>Wood, cloth, stone and paper from maths</em><em>Water that mirrors the garden</em></span></span></a></li><li><a href="detail-sheet.html#fix"><div class="shoji"><img class="" src="img/step-fix-1600.webp" srcset="img/step-fix-900.webp 900w, img/step-fix-1600.webp 1600w" sizes="(max-width:700px) 100vw, (max-width:1100px) 50vw, 33vw" width="1600" height="900" alt="Guest room 1 with its writing desk and painted pine" loading="lazy" decoding="async"><b class="pane l"></b><b class="pane r"></b></div><span class="seal" aria-hidden="true">五</span><span class="tx"><small>Step 5</small><strong>Walk it like a client and fix what looks off</strong><span><em>One plain sentence per problem</em><em>Look between the stops</em><em>Switch things off one by one</em></span></span></a></li><li><a href="detail-sheet.html#optimize"><div class="shoji"><img class="" src="img/step-optimize-1600.webp" srcset="img/step-optimize-900.webp 900w, img/step-optimize-1600.webp 1600w" sizes="(max-width:700px) 100vw, (max-width:1100px) 50vw, 33vw" width="1600" height="900" alt="The stone pool with the sun on the water" loading="lazy" decoding="async"><b class="pane l"></b><b class="pane r"></b></div><span class="seal" aria-hidden="true">六</span><span class="tx"><small>Step 6</small><strong>Make it light without losing the look</strong><span><em>Only draw what this spot can see</em><em>Build the walk while the opening plays</em><em>A pixel budget</em></span></span></a></li></ol>
+<p class="wrap go"><a class="btn red" href="detail-sheet.html">Read the detail sheet <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn" href="downloads/minamo-house-detail-sheet.pdf" download>PDF <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg></a><a class="btn" href="downloads/minamo-house-detail-sheet.md" download>Markdown <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg></a></p>
+</section>
+
+<section id="hours" class="hours">
+<img class="bg" src="img/step-polish-1600.webp" srcset="img/step-polish-900.webp 900w, img/step-polish-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" loading="lazy" decoding="async">
+<div class="panel"><h2>The hours it took</h2>
+<p class="key"><span class="b1">Furnish</span><span class="b2">Polish</span><span class="b3">Review</span></p>
+<ul class="rows"><li><span>Living room</span><span class="bar" aria-hidden="true"><i class="b1" style="--w:16.22%"></i><i class="b2" style="--w:21.62%"></i><i class="b3" style="--w:16.22%"></i></span><b>5 h</b></li><li><span>Kitchen</span><span class="bar" aria-hidden="true"><i class="b1" style="--w:16.22%"></i><i class="b2" style="--w:21.62%"></i></span><b>3 h 30</b></li><li><span>Master bedroom</span><span class="bar" aria-hidden="true"><i class="b1" style="--w:21.62%"></i><i class="b3" style="--w:21.62%"></i></span><b>4 h</b></li><li><span>Patio, koi pond and pool</span><span class="bar" aria-hidden="true"><i class="b1" style="--w:43.24%"></i><i class="b3" style="--w:56.76%"></i></span><b>9 h 15</b></li></ul>
+<p class="tot"><span>The whole house, Astra in Codex</span><b>82 h 50</b></p>
+<p class="small">That is the AI’s time, not mine. A lot of it ran while I was asleep. <a href="detail-sheet.html#hours">See every room</a></p></div>
+</section>
+
+<section id="take" class="cut">
+<div class="wrap top"><h2>Take it home</h2></div>
+<div class="wrap split">
+<div><h3>Run it on your computer</h3>
+<ol class="run"><li>Unzip the folder.</li><li>Open a terminal inside it.</li><li>Type this and leave it open: <span class="cmd"><code id="cmd">python3 -m http.server 8000</code><button class="copy" type="button" data-copy="cmd"><span>Copy</span></button></span></li><li>Go to <code>http://localhost:8000</code> in your browser.</li></ol>
+<p>Double-clicking <code>index.html</code> will not work. Browsers only run this kind of code from a server, and that one line starts one. On Windows it is <code>py -m http.server 8000</code>.</p>
+<p>Or open the folder in Claude Code or Codex and ask it to run the page for you.</p>
+<ul class="dl"><li><a href="downloads/minamo-house-astra-6-3.zip" download><b>Astra 6.3, full code</b><span>1.0 MB zip</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg></a></li><li><a href="downloads/minamo-house-opus-5-6.zip" download><b>Opus 5.6, full code</b><span>1.1 MB zip</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg></a></li><li><a href="downloads/minamo-house-detail-sheet.pdf" download><b>Detail sheet</b><span>PDF</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg></a></li><li><a href="downloads/minamo-house-detail-sheet.md" download><b>Detail sheet</b><span>Markdown, for your AI</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg></a></li></ul></div>
+<div><h3>Change these first</h3>
+<dl class="chg"><div><dt>Where the camera goes</dt><dd><a href="astra-6-3/shared/route.js"><code>shared/route.js</code></a><span>Each stop is one line. Change <code>hold</code> to rest longer, <code>yaw</code> to turn your head.</span></dd></div><div><dt>The scanning wave</dt><dd><a href="astra-6-3/shared/survey.js"><code>shared/survey.js</code></a><span>Its colours, its grid and how thick the gold edge is.</span></dd></div><div><dt>The name on the sheet</dt><dd><a href="astra-6-3/opening/margin.js"><code>opening/margin.js</code></a><span>Look for <code>Minamo House</code>.</span></dd></div><div><dt>The kitchen stools</dt><dd><a href="astra-6-3/shared/kitchen-plan.js"><code>shared/kitchen-plan.js</code></a><span>Move one and it moves on the plan and in the room. Leave the island alone, the sink has its own numbers and the picture breaks.</span></dd></div><div><dt>The sky</dt><dd>In the address<span>Add <code>?light=morning</code> or <code>?light=night</code> at the end of the address. It changes the sky over the pond. The living room keeps its late sun.</span></dd></div><div><dt>Jump to a room</dt><dd>In the address<span>Add <code>?at=1032</code> for the living room or <code>?at=1970</code> for the koi pond.</span></dd></div></dl></div>
+</div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Minamo House is an invented house. No photos, no image files and no downloaded 3D models inside it.</p>
+<p>It runs on <a href="https://threejs.org/">Three.js</a>, which is MIT licensed. The titles are set in Shippori Mincho B1 and the text in Zen Kaku Gothic New, both under the <a href="fonts/OFL-ShipporiMinchoB1.txt">Open Font License</a>.</p>
+</div></footer>
+</body></html>
